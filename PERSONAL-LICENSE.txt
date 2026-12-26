@@ -1,0 +1,191 @@
+ZIPPENCRYPT PERSONAL USE AND SECURITY RESEARCH LICENSE
+Version 1.0 — Effective December 8, 2026
+Public development-preview license
+
+1. Parties and scope
+
+The licensor is Jennifer Lankford, an individual in North Carolina,
+United States (Licensor). Go2Guy is the product brand, not a separate legal
+entity. Licensing and support contact: go2guytech@gmail.com. No street address
+is designated by this document. Email notice does not replace a method of
+service or disclosure that applicable law requires.
+
+This license concerns the original proprietary portions of ZippenCrypt 1.1.0,
+including its desktop executable, library, examples and accompanying original
+documentation, as identified in the approved release manifest (Software).
+Third-party components are governed separately under section 7. It does not
+license Radial Bloom, Marlow Player or every Go2Guy product.
+
+
+2. Acceptance
+
+The download page displays a link to this license before the download actions.
+By choosing an explicitly labeled agreement-and-download action, you accept
+this license if you have legal capacity to agree. Where necessary, an
+authorized adult or representative must agree. If you do not agree, do not
+exercise permissions offered by this license. Merely viewing the website is
+not acceptance. Rights available under law or third-party licenses do not
+depend on accepting this proprietary license. The download page does not
+collect or store an identity-linked acceptance record.
+
+3. Free personal use
+
+Licensor grants you a nonexclusive, royalty-free license to download, install,
+run and make reasonable backup copies of the Software on devices you own or
+are authorized to administer for your own personal, non-business purposes.
+You may use the library in private, non-distributed personal projects. You may
+privately adapt your lawfully obtained copy for those purposes, with no duty
+to submit changes or publish source. This is a binary license; source delivery
+is not promised.
+
+Personal use excludes use for an employer, client, business, government agency
+or other organization, including internal operations and delivering paid work.
+A nonprofit or educational institution is an organization, not an individual
+personal user. Purely personal learning is allowed. Section 4 independently
+permits qualifying research, including organizational research, without a
+business license. Business evaluation beyond that research needs written
+permission or a commercial agreement; there is no implied free trial period.
+
+There is no personal-use subscription, required tip, license activation server
+or royalty. The license does not expire merely because a later version is
+released or commercial pricing changes, subject to termination for breach.
+
+4. Free good-faith security research
+
+Individuals and organizations may, without charge, install, run, inspect,
+disassemble, decompile, reverse-engineer and privately modify lawfully
+obtained Software for good-faith investigation, teaching and verification of
+its behavior or security. Research must use systems and data you own or have
+express permission to test, and be conducted to avoid harm to others.
+
+You may publish truthful findings, criticism, performance/security comparisons,
+algorithm descriptions, test vectors and independently written analysis tools.
+You may publish the minimum proprietary excerpts or proof-of-concept changes
+reasonably needed to substantiate a finding, with origin identified. This
+permission does not authorize distributing a substantially complete original
+or reconstructed product, a general replacement library, or a repackaged app.
+Third-party license rights and independent implementation rights are reserved.
+
+Research does not become a paid licensed use solely because a researcher is
+employed, funded by a university, receives a research grant, or publishes in
+a paid venue. Ordinary business use, client encryption services and product
+integration remain outside this research permission.
+
+Licensor will not pursue claims based on Licensor-controlled copyright,
+contract or access-control rights solely for research and publication within
+this section. Where Licensor's permission is legally relevant, it is given
+for that scope. Licensor cannot grant rights in third-party systems or rights
+Licensor does not control, bind third parties, or promise immunity under law.
+
+Testing Go2Guy websites, hosting accounts, payment systems, other people's
+files or live services is not authorized here. Do not expose personal data,
+disrupt services or imply endorsement. No bounty, payment or confidentiality
+agreement arises from submitting a report. A report to go2guytech@gmail.com
+before publication is appreciated but not required; no publication embargo,
+prior approval or nondisparagement restriction is imposed. Reports are not
+automatically assigned to Licensor or treated as confidential submissions.
+
+5. Redistribution and commercial use
+
+Except for section 4, third-party rights or applicable law, you may not share,
+mirror, sell, sublicense or distribute the proprietary Software or deliver
+products incorporating it without separate written permission. Share the
+official download link instead. An organization-use license does not alone
+grant external distribution rights. Removing branding does not remove these
+restrictions, and no trademark permission to impersonate Go2Guy is granted.
+
+You retain your rights in your own data. A file is not a copy of the Software
+merely because it was encrypted or decrypted with it. Sharing those output
+files does not itself trigger a product-distribution royalty. Business use
+of the Software still requires the applicable commercial permission.
+
+6. Retained rights
+
+Licensor retains rights in the proprietary Software. This license does not
+claim exclusive ownership of mathematical ideas, algorithms as such, facts,
+public-domain material, independently authored programs or third-party code.
+It does not restrict an act that applicable law permits notwithstanding a
+contractual prohibition. No patent ownership, registration or indemnity is
+represented; no patent grant beyond rights necessary under rights Licensor
+actually controls to exercise these permissions is implied.
+
+7. Third-party components
+
+The PCG-derived component retains its Apache License 2.0 rights. Bundled
+Microsoft runtime components retain their respective MIT and included
+third-party terms. Preserve applicable notices and license texts as those
+licenses require. The proprietary limitations, prices and research conditions
+in this document do not narrow independently available third-party rights.
+The supplied notices identify the components; inclusion in one DLL or archive
+does not convert them all to this proprietary license.
+
+8. Experimental security and data precautions
+
+This release is custom, deterministic and unauthenticated, with no independent
+security audit. It has no nonce, authentication tag, checksum or password
+stretching. Equal inputs/prefixes under a reused key produce equal outputs/
+prefixes. A wrong key or altered ciphertext may produce output without error.
+The PCG-derived generator is not a cryptographic random generator. Encryption
+keys are lowercased by the implementation; command-line keys may be visible
+in shell history/process listings. No guarantee of secure memory erasure is
+made. Ciphertext length preservation is not compression or security proof.
+
+Use copies of disposable test data and keep independent backups. Do not rely
+on this preview as the sole protection for secrets, critical infrastructure,
+safety-critical operations or regulated data. Tests and AI-assisted recovery
+attempts do not establish AI resistance, AES-equivalent security, regulatory
+compliance or government approval. No recovery service or key escrow exists.
+
+9. Warranty disclaimer and liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+AS IS AND WITH ALL FAULTS, WITHOUT EXPRESS OR IMPLIED WARRANTIES, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+LICENSOR DOES NOT WARRANT SECURITY, ERROR-FREE OPERATION, DATA RECOVERY OR
+CONTINUED AVAILABILITY. NO SUPPORT, UPDATE OR RESPONSE-TIME DUTY IS CREATED.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR IS NOT LIABLE FOR INDIRECT,
+SPECIAL, INCIDENTAL OR CONSEQUENTIAL LOSS, INCLUDING LOST PROFITS, LOST DATA
+OR BUSINESS INTERRUPTION, ARISING FROM THE SOFTWARE. THE AGGREGATE
+LIMIT ON LICENSOR'S OTHER LIABILITY UNDER THIS FREE LICENSE IS USD 100.
+
+These provisions do not exclude liability for fraud, intentional misconduct,
+gross negligence, death or personal injury to the extent it cannot lawfully
+be limited, or any nonwaivable statutory right or remedy. Where a limitation
+is prohibited, the applicable law controls. This is not a promise that every
+exclusion is enforceable in every jurisdiction.
+
+10. Termination and version stability
+
+Licensor may terminate proprietary permissions for a material breach not
+cured within 30 days after written notice identifying it. For an incurable
+breach, termination requires written notice identifying the grounds. Research
+criticism or publication within section 4 is not a breach. You may terminate
+by stopping use and deleting copies except legally retained archival evidence.
+
+After termination, cease exercising proprietary permissions and remove the
+affected copies, except evidence required by law. Termination does not revoke
+third-party licenses, lawful publications, your data rights, or permissions
+already validly exercised. Rights and obligations intended to survive include
+ownership, third-party rights, notices, accrued claims, disclaimers and limits.
+New online terms do not retroactively change this accepted version; a new
+license applies only if separately accepted for the applicable release.
+
+11. Law, notices and general provisions
+
+North Carolina law, without its conflict-of-laws rules, governs except where
+mandatory law requires otherwise. This choice does not deprive a consumer of
+nonwaivable protections. No mandatory arbitration or class-action waiver is
+imposed. A court must have lawful jurisdiction and venue; this document does
+not select an unknown county or waive protections against an unlawful forum.
+
+Routine notices may be emailed to go2guytech@gmail.com and the address you
+designate. Notice provisions do not authorize ignoring court-service rules.
+Applicable export, sanctions and other laws remain applicable to both parties;
+this clause neither determines classification nor authorizes distribution.
+
+An unenforceable provision is limited or severed as law permits without
+erasing remaining valid terms. Waivers must be explicit; silence alone is not
+a waiver. This accepted license, its release identification and third-party
+notices state this free grant; a later commercial agreement governs only the
+additional rights it expressly grants. Amendments require express agreement.

@@ -1,0 +1,11 @@
+ZippenCrypt readable source notice
+
+This release voluntarily supplies readable original source alongside the
+compiled software. PERSONAL-LICENSE.txt version 1.0 remains the personal-use
+and good-faith research permission; its statement that source delivery is not
+promised does not describe the contents of this source-inclusive release.
+Source availability does not grant general redistribution or commercial
+permissions, transfer ownership, or create an OSI open-source license.
+The original source is supplied for the personal adaptation and research
+purposes permitted by that license. Third-party rights remain separate.
+Contact go2guytech@gmail.com for commercial arrangements.
