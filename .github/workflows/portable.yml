@@ -1,0 +1,39 @@
+name: Portable CLI checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['Portable.cs', 'Portable.csproj', 'build_cli.py', '.github/workflows/portable.yml', 'Zippencrypt-Source-1.1.0.zip']
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, rid: linux-x64}
+          - {os: ubuntu-24.04-arm, rid: linux-arm64}
+          - {os: windows-2022, rid: win-x64}
+          - {os: macos-15, rid: osx-arm64}
+          - {os: macos-15-intel, rid: osx-x64}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python build_cli.py ${{ matrix.rid }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: znc-1.1.1-${{ matrix.rid }}
+          path: packages/
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
